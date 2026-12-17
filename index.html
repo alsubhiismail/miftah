@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مفتاح · تسليم واستلام الشقق</title>
+<meta name="claude:search" content="مفتاح: تطبيق لتسليم الشقق للمستأجرين واستلامها منهم عبر محضر حالة الوحدة. يفحص المهندس كل غرفة وبنداً بنداً بالصور، ويقارن البرنامج حالة الخروج بحالة الدخول ويحسب المبلغ على المستأجر، ثم يوقّع المستأجر وفريق التأجير ويعتمد مدير المرافق. Move-in and move-out unit condition report app, like a digital property inspection checklist.">
+<meta name="description" content="مفتاح: تسليم واستلام الشقق بمحضر حالة الوحدة.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#8B7E49">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>/* fonts load without holding up the first screen */(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap';document.head.appendChild(l);})();</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app"><div id="boot" class="loading" style="min-height:90vh;display:grid;place-items:center;color:#8A8576;font-family:sans-serif">مفتاح · Miftah</div></div>
+<noscript><p style="padding:24px;font-family:sans-serif">يحتاج مفتاح إلى تفعيل JavaScript. · Miftah needs JavaScript turned on.</p></noscript>
+<script>
+/* If Miftah cannot start, say so on the screen (with the reason) instead of staying blank. */
+(function () {
+  function show(msg) {
+    var b = document.getElementById('boot');
+    if (!b) return;
+    b.removeAttribute('id');
+    b.innerHTML = '<div style="max-width:440px;padding:24px;text-align:center;line-height:1.8;color:#3A372F"><b style="font-size:18px">مفتاح · Miftah</b><p>' + msg + '</p><button type="button" data-reload style="font:inherit;padding:10px 22px;border-radius:10px;border:0;background:#8B7E49;color:#fff">إعادة المحاولة · Try again</button></div>';
+  }
+  document.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('[data-reload]')) location.reload(); });
+  window.__bootFail = function (why) {
+    show('تعذّر تشغيل مفتاح على هذا المتصفح.<br>Miftah could not start on this browser.<br><small dir="ltr" style="color:#8A8576;word-break:break-all">' + String(why || 'error').replace(/[<>&]/g, '') + '</small>');
+  };
+  window.addEventListener('error', function (e) { window.__bootFail((e && e.message) + (e && e.lineno ? ' @' + e.lineno + ':' + e.colno : '')); });
+  setTimeout(function () { show('ما زال التحميل جارياً… تأكد من اتصال الإنترنت ثم أعد المحاولة.<br>Still loading… check the connection and try again.'); }, 20000);
+})();
+</script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>if (typeof render !== 'function' && window.__bootFail) window.__bootFail('app.js did not load');</script>
+</body>
+</html>
